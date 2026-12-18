@@ -1,0 +1,11 @@
+name: gpet-plantuml
+
+services:
+  plantuml:
+    image: plantuml/plantuml-server:jetty
+    container_name: gpet-plantuml-server
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:55566:8080"
+    environment:
+      PLANTUML_LIMIT_SIZE: "8192"
