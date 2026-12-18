@@ -1,0 +1,18 @@
+@startuml public
+left to right direction
+actor "Visitante" as visitor
+rectangle "GPET - Área Pública" as public {
+  usecase "Visualizar Atividades Formativas" as UC01
+  usecase "Pesquisar Atividades Formativas\n por nome" as UC02
+  usecase "Visualizar Atividades Informativas" as UC03
+  usecase "Pesquisar Atividades Informativas" as UC04
+  usecase "Visualizar Eventos" as UC05
+
+}
+visitor --> UC01
+UC01 ..> UC02 : <<extends>>
+visitor --> UC03
+UC03 ..> UC04 : <<extends>>
+visitor --> UC05
+
+@enduml

@@ -1,0 +1,18 @@
+@startuml app
+left to right direction
+actor "Professor" as pro
+actor "Pesquisador" as pes
+actor "Administrador" as adm
+rectangle "GPET - Aplicativo" as app {
+  usecase "Criar Atividade Formativa" as UC001
+  usecase "Criar Atividades Informativas" as UC002
+  usecase "Criar Evento" as UC003
+}
+pro --> UC001
+pes --> UC002
+
+
+adm --> UC001
+adm --> UC002
+adm --> UC003
+@enduml
